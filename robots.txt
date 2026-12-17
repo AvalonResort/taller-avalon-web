@@ -1,0 +1,3 @@
+# Herramienta interna: que no la indexen los buscadores
+User-agent: *
+Disallow: /
